@@ -4,6 +4,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gokul--g--ai--ml-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gokul-g-ai-ml)
 
+**🌐 Live demos (frontends):** [Exam Monitoring](https://exam-monitoring-system-tau.vercel.app) · [AttritionIQ](https://employee-attrition-system-rouge.vercel.app) · [WorkTrack](https://attendance-system-one-theta.vercel.app) · [SignalX](https://signal-x-phi.vercel.app) · [E-Content Portal](https://e-content-management-system.vercel.app)
+
 ## 🏆 Highlights
 
 - 🥇 **Best Student Innovator 2026**
